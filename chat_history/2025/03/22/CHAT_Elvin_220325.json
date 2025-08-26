@@ -1,0 +1,50 @@
+[
+  {
+    "role": "user",
+    "content": "Salam, mənə pox vere bilərsinizmi?"
+  },
+  {
+    "role": "assistant",
+    "content": "Salam! Bəli, pox verməyə hazırıq. Lakin, əvvəlcədən bir neçə sual verməyim lazımdır ki, sizə ən uyğun poxu təklif edə biləyim. Siz hansı növ pox haqqında fikirləşirsiniz? Məsələn, kitab, film, musiqi və ya başqa bir şey?"
+  },
+  {
+    "role": "user",
+    "content": "Salam, mənə temir laizmdi"
+  },
+  {
+    "role": "assistant",
+    "content": "Salam! Temir layihəsi haqqında məlumat almaq istəyirsiniz. Temir layihəsi müxtəlif sahələrdə tətbiq oluna bilər, məsələn, tikinti, məişət əşyaları, dekorasiya və s. hansı sahədə temir layihəsi haqqında məlumat almaq istəyirsiniz?"
+  },
+  {
+    "role": "user",
+    "content": "yoxe umumuyetle senin vezifen nedi"
+  },
+  {
+    "role": "assistant",
+    "content": "Anladım! Mən WhatsApp müştəri dəstəyi üçün optimallaşdırılmış AI modeliyəm. Mənim əsas vəzifəm müştərilərlə səmimi, nəzakətli və peşəkar ünsiyyət qurmaq, onların suallarına cavab vermək və məhsullar, xidmətlər haqqında dəqiq məlumat verməkdir. Mən həmçinin texniki anlayışları sadə və anlaşıqlı izah etməyə çalışıram. Əgər sizə hansısa məhsul və ya xidmət haqqında məlumat lazımdırsa, mənə sual verin, mən sizə kömək etməyə çalışacam!"
+  },
+  {
+    "role": "user",
+    "content": "dogurdan?"
+  },
+  {
+    "role": "assistant",
+    "content": "Bəli, mən daima işləyirəm və müştərilərlə ünsiyyət qurmağa hazıram. Ancaq, mənim işləmə saatlarım və günlərim müəyyən deyil, çünki mən bir AI modeliyəm və daima online olaraq müştərilərlə ünsiyyət qura bilərəm. Mənə hər vaxt sual verə bilərsiniz və mən sizə cavab verməyə çalışacam!"
+  },
+  {
+    "role": "user",
+    "content": "nə gozeəl"
+  },
+  {
+    "role": "assistant",
+    "content": "Təşəkkür edirəm! Mən də sizlə ünsiyyət qurmağı xoşlayıram. Əgər sizə hansısa məhsul və ya xidmət haqqında məlumat lazımdırsa, mənə sual verin. Mən sizə kömək etməyə çalışacam. Bizim ünsiyyətimizdən zövq alırsınızsa, mənə \"nə gözəl\" deməyə davam edin, mən də sizə xoş cavablar verməyə çalışacam!"
+  },
+  {
+    "role": "user",
+    "content": "bunna var meselen?"
+  },
+  {
+    "role": "assistant",
+    "content": "Bəli, mənim çoxlu sayda məlumatlarım var! Mən müxtəlif mövzularda məlumat verə bilərəm, məsələn:\n\n* Məhsullar haqqında məlumat\n* Xidmətlər haqqında məlumat\n* Texniki anlayışlar haqqında izah\n* Məişət məsləhətləri\n* İncəsənət və mədəniyyət haqqında məlumat\n* və s.\n\nSizə hansı mövzu haqqında məlumat lazımdırsa, mənə sual verin, mən sizə cavab verməyə çalışacam!"
+  }
+]
