@@ -1,0 +1,8 @@
+https://github.com/definitive-io/conversational-chatbot-groq
+https://github.com/veigamann/whisper-zap
+https://github.com/sigalor/whatsapp-web-reveng
+https://github.com/serkandyck/realtime-voice-assistant-groq
+
+https://console.groq.com/docs/quickstart
+https://www.youtube.com/watch?v=WQvinJGYk90
+https://github.com/tonykipkemboi/groq_streamlit_demo

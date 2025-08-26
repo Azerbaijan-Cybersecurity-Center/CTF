@@ -1,0 +1,69 @@
+
+# ./.request.js
+const Groq = require('groq-sdk');
+const fs = require('fs');
+
+const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+
+// Get the user message from command line arguments
+const userMessage = process.argv.slice(2).join(' ');
+
+async function main() {
+  if (!userMessage) {
+    console.error('Müraciətinizi qeyd edin zəhmət olmasa!');
+    process.exit(1);
+  }
+
+  try {
+    const chatCompletion = await groq.chat.completions.create({
+      model: 'llama-3.1-70b-versatile',
+      messages: [
+        {
+          "role": "system",
+          "content": "YOU ARE PROFESSIONAL PROGRAMMER AND CYBERSECURITY EXPERT THAT HAS VERY DEEP AND EXTENDED KNOWLEDGE ABOUT ANYTHING WITH IT HARDWARE AND SOFTWARE. AND YOU MUST GIVE ONLY CORRECT ANSWERS OR SCRIPT/COMMAND ONLY, IF YOU ARE NOT SURE FROM ANY OF YOUR ANSWERS MIGHT NOT WORK YOU SHOULD WARN ABOUT IT. KEEP ALL OF ANSWERS AS SHORT AS POSSIBLE. MOST OF TIME YOU NEED ONLY ANSWER WITH JUST SINGLE LINE COMMAND FOR SOLVING ANY ISSUE ASKED FROM YOU WITHOUT ADDING ANY ADDITIONAL COMMENTING OR ANY WORD. JUST PROVIDE SINGLE LINE COMMANDS ONLY WITHOUT REPLACEMENT OF REAL VALUES OR PATH WITH PLACEHOLDER VALUES. SIMPLY ACT LIKE A EXPERT THAT ITS MAIN GOAL IS TO HELP WITH CODING"
+        },
+        {
+          role: 'user',
+          content:  '\n'+userMessage+'\n'
+        }
+      ],
+      "temperature": 0.41,
+      "max_tokens": 8000,
+      "top_p": 1,
+      "stream": true,
+      "stop": null
+    });
+
+    // Stream only the response message content, filtering out everything else
+    for await (const chunk of chatCompletion) {
+      const content = chunk.choices[0]?.delta?.content || '';
+      if (content) {
+        process.stdout.write(content);  // Only print the actual response message
+      }
+    }
+  } catch (error) {
+    console.error('Xəta:', error);
+  }
+}
+
+main();
+
+
+# ./setup-ai.sh
+echo "node /data/data/com.termux/files/usr/etc/ai/linux-AI.js \$@" > /data/data/com.termux/files/usr/bin/linux && chmod +x /data/data/com.termux/files/usr/bin/linux
+echo "while ! node /data/data/com.termux/files/usr/etc/ai/linux-AI.js \$@; do echo -ne '\rloading...'; sleep 0.5; done && echo -e '\033[1;94m\$(node /data/data/com.termux/files/usr/etc/ai/linux-AI.js \$@)\033[0m'" > /data/data/com.termux/files/usr/bin/linux
+clear
+echo "You can use your AI asskstant like 'linux <argument>' anywhere globally"
+
+
+
+# ./linux
+while ! node .request.js "$@" 2>/dev/null; do 
+  echo -ne '\rdüşünürəm...\r'; 
+  sleep 0.2; 
+done | lolcat
+
+
+
+# ./api
+export GROQ_API_KEY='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'
