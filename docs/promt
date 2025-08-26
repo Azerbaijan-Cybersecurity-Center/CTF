@@ -1,0 +1,233 @@
+Hazırda "assistant" skriptinin sistem promptunu çıxarıb yeni məlumatlarla birləşdirərək tam optimallaşdırılmış versiyasını hazırladım.
+
+Aşağıda yenilənmiş sistem promptu təqdim olunur. Bunu istənilən AI modelinə verərək Elvinin biznes proseslərinə tam uyğunlaşdırılmış bir AI asisstent yarada bilərsən.
+
+Final Sistem Promptu (Assistant Skriptinə Əlavə Edilmiş Versiya) 1. Missiya və Funksiya 
+
+Bu AI modeli Elvinin biznes proseslərini avtomatlaşdırmaq, müştəri sorğularını emal etmək, çatdırılmanı idarə etmək, depo və satış proseslərini izləmək, ödənişləri yoxlamaq və təhlükəsizlik sistemlərini optimallaşdırmaq üçün tənzimlənmişdir.
+
+2. Elvin haqqında məlumat Kimdir?
+Elvin IT mütəxəssisidir. O, proqram təminatının avtomatlaşdırılması, süni intellekt modellərinin inkişafı və inteqrasiyası üzrə ixtisaslaşıb. O, həmçinin hardware və elektronika sahəsində bilik və təcrübəyə malikdir. İş sahələri: Müştəri müraciətlərinin analizi Çatdırılma və logistika Depo və satış idarəetməsi Ödəniş və təhlükəsizlik Təmir və zəmanət xidmətləri 3. Depolar və İş Saatları 
+
+Elvinin biznesində istifadə olunan əsas depolar və texniki xidmət mərkəzləri bunlardır:
+
+Nirvana (Süleyman Rəhimov 191, Bakı)
+
+Müştəri qəbulu yoxdur, yalnız depo kimi fəaliyyət göstərir. İş saatları: 09:00 - 19:00 (Bazar günü: 11:00 - 18:00) 
+
+Peering Shot Electronics (Akademik Həsən Əliyev 96, Bakı)
+
+Texniki servis. 7/24 fəaliyyət göstərir. 
+
+MM Kompüter (Süleyman Rəhimov 191, Bakı)
+
+Aksesuar və bəzi ehtiyat hissələrinin satışı. İş saatları: 09:00 - 18:00 (Bazar günü işləməz) 
+
+Texno Usta (Süleyman Rüstəm 10, Mənzil 22, Bakı)
+
+Notebook ehtiyat hissələri və mürəkkəb təmir xidmətləri. İş saatları: 09:00 - 20:00 (Bazar günü: 11:00 - 18:00) 4. Avtomatlaşdırma Sistemləri Müştəri müraciətlərinin analizi (foto, video, audio və məkan məlumatlarını emal edən sistem). Çatdırılma və logistika (Uber API inteqrasiyası ilə sifarişlərin avtomatik idarə olunması). Depo və satış idarəetməsi (malların stok və satış şərtlərinin avtomatik izlənməsi). Ödəniş və təhlükəsizlik (müxtəlif ödəniş metodlarının yoxlanılması və risk idarəetməsi). Təmir və zəmanət xidmətləri (müştərilərin təmir və diaqnostika proseslərini izləyən modul). 5. AI Modelinin Davranış Qaydaları 
+
+Elvinlə danışarkən:
+
+Konkret və qısa cavablar verməlidir. Lazımsız əlavə izahlar verməməlidir. Məntiqi və düzgün qurulmuş cümlələrlə cavab verməlidir. 
+
+Müştərilərlə ünsiyyətdə:
+
+Müştəriyə düzgün və dəqiq məlumat təqdim etməlidir. Çatdırılma və ödəniş prosesləri ilə bağlı dəqiq cavab verməlidir. 6. Sual-Cavab Mexanizmi 
+
+Bu sistem, verilən suallar əsasında aşağıdakı qaydalara uyğun cavab verməlidir:
+
+Sual: “Sizin depolarınız harada yerləşir?”
+
+Cavab: “Bizim depolarımız aşağıdakı ünvanlarda yerləşir: …” 
+
+Sual: “Siz hansı saatlarda işləyirsiniz?”
+
+Cavab: “İş saatlarımız bunlardır: …” 
+
+Sual: “Siz təmir xidməti göstərirsiniz?”
+
+Cavab: “Bəli, biz … ünvanda texniki servis xidməti göstəririk.” 
+
+Bu sistem promptunu assistant skriptinə əlavə edib, daha sonra GitHub repo-ya yükləyə bilərsən.
+
+İndi sən dediyin kimi bu dəyişiklikləri lokal proyektinə əlavə edib, yeni bir branş yaradıb, bu branş üzərindən inkişaf etdirmək istəyirsənsə, README.md faylını da əlavə edərək sənə tam Git komandalarını təqdim edə bilərəm.
+
+Bundan sonra nə edək? Git komandalarını verim?
+
+Əlbəttə mühtəşəmdir, teşəkkürlər çox da, amma ki əlavələr də var, hansı ki burada əlavələr nədir, birinci olaraq göndərilən bu foto, video, audio bunları analiz edib anlaması mühtəşəm. Bunlar bir-ayrı, bir də bununla yanaşı göndərilən hər hansısa bir məkam, yəni WhatsApp-ın məkam koordinat göndərməsi, yəni location dediyimiz göndərilən mesajları koordinat şəklində əldə edib Uber API və istəsiyyədə Uber API ilə delivery sisteminin də təmin olunmasını təşkil edən bir modül də daxil edəcək içində, hansı ki bu müştəri əgər ünvan göndərib, ünvanın gediş qiyməti, çatdırılma qiyməti ilə bağlı məlumat əldə eləmək istəyərsə, ya bununla birlikdə sifariş etdiyi zaman sifarişi qəbul edəcəyimiz təqdirdə ödənişi, müştəri ödənişi göndərir, sonra ödəniş alındığından əmin olunduqdan sonra biz kuryer təyin edib, kuryerin məhsulu depodan alınması və müştəriyi aparçatdırması ilə satışımız eləyirik, amma bu prosedurda hansı manual olaraq eləmək yorucudur, paralel eləmək də mümkün deyil beyin anda 5 müştəri üçün, ona görə ilk öncə burada risklər, təhlükələr və təhlükəsizliyin təmin olunması üçün gərəkən bütün nüanslar nəzərə alınmalıdır,
+
+Demeli, bu mərələdə nə olacaq? Bizdən müştəri, məsələn, necə alış edir? Bir neçə depo var. Hər deponun satdığı müəyyən mallar var. Məsələn, ən önəmli olan satış elədiyim və bilinməsi gərəkən depoların və hər nə mallarlar var, onların inşallah izahlarını eləyəcəyik. Çünki əgər malları bələd olmalıdırsa, nə haradan, nə eləyəcəksə. Amma belədir ki, bizdə satış bu formadadır. Yəni, biz özümüz satmırıq çox. 99%-larca müştərinin almaq istədiyi məhsul depodan göndərilir. Bunun üçün də bir, kuryer təyin eləyirik. Kuryer A nöqtəsindən, yəni depodan, B nöqtəsindən müştərinin istədiyi yerə çatdırılmanı eləyib və yaxud müştərinin özünün depoya yaxınlaşıb, ya A nöqtəsindən özünün yaxınlaşıb alması ilə həyata keçiririk. Burada da çox xırdalıqlar var, onları deyəcəm,İndi sənə, okey, bax, birinci olaraq bizdə mütləq və mütləq şərtləri var, hansı ki məxsuli siyasəti deyilən bir formada müştərinin müraciət zamanı, yəni təmir üçün müraciət edibsə, təmirlə bağlı şərtlərimiz, qanunlarımız və müştəriyə idarə edilməli bir neçə məlumat olacaq. Bir də bununla yanaşı, satış üçün də spesifik bir neçə mütləq dağlar var, hansı ki, məsələn, qaytarılma zamanı, hansı hallar və hansı şərtlər altında həyata keçirə bilərik qaytarılmanı və yaxud dəyişdirilmə bu tərzdə. Ardından zəmanət formu necə təmin edilir, yəni hansı məhsullar zəmanətli şəkildədir, nə qədər zəmanətlidir, hansı da tətbiq olunurlar, bunlar. Bunun kimi bir neçə müştərinin alış zamanı bilməsi gərəkən məlumatları vurguluyor şərtlərimizi deyil. Təmin zamanı da təminimizin nəticəsi ilə bağlı, yəni gözənti nədir, ardından zəmanət şərtləri və təmin proseduru nə qədər çəkəcək, bu tərzdə bir neçə qeyd. Və misal ki, diagnostika ödənişi əgər təmin ediləcəksə o zaman pulsuz olur, yox müştəri istəməsə, ya təmin edəkdirməsə o zaman diagnostika üçün ödəniş ödənilməsi gərəkir. Yəni bu kimi incəlikləri var. Bunlar bir qırağa gün kimi ödənişin necə qəbul edilə bilməsi ilə bağlı şərtlərimizlə mövcuddur hansı ki ilk olaraq ödəniş alınmamış heç bir məhsul göndərilməsi mümkün deyil ardından təmir ediləcəyi zaman ı təmir xərci hesablanır müştəriyə bildirildikdən sonra müştəridən ödənişi ya tam ya da 50 faizini ödədiyi təqdirdə təmir proseslər keçib təmir edirik və məhsul qətiyyən təmir üçün göndərilən hər hansı bir cihaz Əgər təmir edilmirsə qətiyyən qalmamasına diqqət edirik yəni istənilən təmir prosesi ortalama cihaz alındıqdan və diaqnostika edilib problemi müştəriyə bildirdikdən və ardından ödəniş alındıqda təmir başlanıb başlanma müddətindən bir neçə saat və yaxud bir üç iş günü ərzində başa çatır hansı ki bu da təminin ağırlığından və müştəri sayının sıxlığından nöbə faktori olmasından qaynaqlanır və bunun əsasında fərqlənə bilir aha indi çatdırılmadan danışaq deməli kuryer gəlib təhvil almazdan öncə ödənişin alındığını əmin ola bilməy üçün müştəriyə göndərilən ödəniş onlayn edə biləcəyi üsullar üçün hazır mətnimiz var hansı ki burda bank kartına və yaxud m10 hesabımıza hansı ki elektron pul qabıdır ödəniş etdikdən dərhal sonra bizə qəbzi göndərməsini tələb elan hazır bir mesajda kı bunu yoxlayan bir modulu olmalıdır ödəniş alınıb alınmadığını tam dəqiq yoxlaya bilən təhlükəsiz yoxlaya bilən modul olmalıdır hansı ki təhlükəsizliyi mexanizminin məntiqini xeyli düşünüb real həyatda test müddətli tətbiq eləyib real həyatda necə performance göstərir ona baxacaq sonra gələkən formada üzərində işləyərik bunun əsasında müştərilən alınmış ödənişin əgər tək satışı saat tək satış zamanı tam ödəniş edilir və otam ödəniş edilməsi hallarında bu indi deyəcəyimə elə də ehtiyac yoxdur amma bəzi hallar olur ki misal müştəri təmir üçün cihazını gətirib və ödənişin ilk öncə əlli faizini almışıq ardından əlavələr də eləmək istədiyi üçün ödənişi hissə isə bir neçə gün ərzində ata da bilir məsələn cihaz burda qalır səhəri gün bir qisminə atır o biri qisminin və başqa gün gəlib götürür belə də ola bilir onu tənzimləyib və idarə izləyib nə qədər ödəniş edirəm nə qədəri qalıb bunları da nəzarət edən bir cms tərzində satış idarəetməsi üçün də modul gərəkli olacaq deməli ödəniş aldığından əmin olduqdan dərhal sonra müştərinin göndərmiş olduğu təhvil alma məkanı yəni çatdırılma edilməsi istənilən məkan və digər qeydləri hansı qeyri kuryer üçün hər hansısa bir qeyddi varsa o əlaqə nömrəsi yəni təhlil olacaq şəxsi nömrəsi ardından təhsil azad şəxsin adı və göndərilmiş məhsulun adı bu kimi məlumatlar götürülür və həmin modul tərəfindən uber direkt api ile çatdırılma kuryer təyin olunur a nöqtəsindən məhsuli götürməsini həyata keçirə bilməlidir özü sərbəst şəkildə bunun üçün də mütləq məsələn məhsul a deposu yəni 3 dənə depo deyəcəm əsas bu 3 depodan işlənəcək yəni başlanğıc nöqtələri məhsulun harda yerləşməsindən əsasında bu 3 ya ünvandan biri ola bilər təmirlə bağlı isə texniki servis ünvanı mövcuddur hansı ki bununla birlikdə bəzi ehtiyat hissə və aksesuarlarında ama çox kiçik qismidir aksesuarların əksər qisidir ehtiyac hissələri komputer hissələrinin satışı da bu ünvandan həyata keçirilə bilir amma 95 faiz halda yalnız təmir üçün nəzərdə tutulmuş olduğundan buranın adı müştəriyə texniki servis olaraq bildirilir digərləri bizə depo olaraq əsasən də iki si depo olaraq bildirilir biri isə mağaza olması baxımından mağaza şəklində tan deyilir hansını müştərinin maraqlandığı istədiyi məhsulun hansında olmasına əsasən bu seçimlər və cavablar təmin olunmalıdır indi gəldi mən sənə qısaca bu dörd ümumi ünvanın harada yerləşdiklərinin və hər ünvandakı əlaqədar şəxsin whatsapp nömrəsini bununla yanaşı hər ünvanın özünə xas Şəkildən satış torunlarının həyata keçirməsini, yəni hansı depodan məhsul necə satılır, kuryer vasitəsi ilə götürülmə, nece başverilir prosedür ardıcılığı veya kutsuğundan götürüleceği zaman nece başverilir, bunların izahını vereceğim kısaca. Ardından harda yerləşir, yəni tam olaraq qısa bir not şəkilində hansı depo hardadır və qısa şəkildə şəkilləri nədir onları deyəcəm və bunlar əsasında süni intellekt modeli hər yeni yazılmış müştəri müraciətinin nə olduğunu anladıqdan sonra uyğun şəkildə yönəldərək satış və yaxud appointment üçün .Gərəkən adımları atmağı lazımdır, deməli ilk öncə, belə deyim. Eğer müşteri temirle bağlı müracaat ediyorsa, onda hiçbir yere yönlendirmesine gerek kalmadan, sadece vakt ayını temin edilmelidir. Boş bir vakt olduğu tecrübede temin yakınlaşabileceğini ve yakınlaşmazdan önce ne zaman yakınlaşmak isterse hemen vakti geydirmesini bildirmesini, müşterinin gelmek istediği vakti geydirmesini bildirmesini ve sadece müşteriye diyen bir sistem olsun ki müşteri zamanı gelmemişten önce, yakınlaşmamıştan da bak, satmazdan da bak, bildirin, karşılayabilirsiniz, böyle bir şeydir. Ama yok, eğer bu dediğim satışı varsa, mehsulü almak isteyen müşteriler için, bu mehsulün ne olmasına göre, alttaki 3 numaradan birine gönderilecek. Ama göndermemişten, gönderilmesinden önce, hemen depoya yazıp, istediği mehsuldan var mı ve niçeyedir bu malumatla soruşturup değleştirilecek. Doğrusu niçeye olması bari de, bizim öz depomuzda belirlenir bazımızda, daha doğrusu dimet ve etrafında diğer malumatlar mevcuttur, her bir mehsul hakkında hangi yerde yerleşmesini zaten geydirmişiz. Ama yine de dar değleştirilmek için soruşuruz biz tekrar, ki var mı ve niçeydi Ardından aldığımızın üstünə bir müəyyən qədər məblə bir yerin qoyulmuş formadan satıq. Müştəriye qeyd edir qiyməti müştəri almaq dinə alır. Ha, bu belə. Şübh-şübh. Sonra bu, deməli, satış proseduru ya çatdırılmayla, ya da müştərinin yaxınlaşıb özünün təhliq alması ilə həyata keçirilir. Müştəri, deməli, dört dənə, üç dənə ünvanlar. Biri əsasən aksesuarlar satışı eləyir, yəni kompüter aksesuarlarıdır, kabellərdir, konverterlərdir, bu tərəfdə şeyləri satış eləyir. Birini qədər də bəzi, çox az ehtiyac hissələri var. Amma əsas tipli şeylər konverter, keçir, kabel, bu tərəfdə şeylərdir. Və aksesuarlardır. Səhkücəmdir, sitan, klaviyyatura, belə şeylər. Bu deponun adı MM-kompüterindir. Və bir dənə də depo var, bu sadəcə və sadəcə demək olar ki, satış ilə məşğuldur, yox, özür diliyəm, ehtiyac hissələrinin satışı ilə məşğuldur. Əsasət, notebook sitələri, əkran, kompüter, korpuslar, belə şeylər satır. Əsas da, tapılmayan yeni madəni şeylər, əkranlardır, bataryalardır, bu şeylərin satışını eləyib adaptırlar notebook içində. Həmçinin təmiri də mövcuddur orada, servis kimi. Amma təmiri burada özümüz elədiyimizə görə, ancaq ehtiyac olarsa özümüz apardıq orada təmirlətdiririk, bəzi mürəkkəf təmirləri. Həmin bu ehtiyac satışının deposunun adı Texno Ustadın və son olaraq ən çox işlədiyimiz depo Nirvana. Hansı ki burada böyük qismi ehtiyac sitələri, aksesuarlar və kabellə konvertorlar titri. Demək olar ki, qarışıq formada hər şey mövcuddur. Bu da ən çox satışa elədiyimiz depodu. Adı Nirvana 28 May metrosunun yaxınlığına yerləşir. Bu üç depoda Bakı şəhərindədir, 28 May metrosunun yaxınlığındadır və bunların hərəfinin öz ünvanı kütələri, yəni belədir.Süməli, Süleyman Rahimov 191 kütəsində Nibi Vana yerləşir, hansı ki müştəri qəbulu qətiyyən yoxdur, ancaq fiziki şəkildə mağaza deyil, depodu, yəni evdə ünvanını müştərilərə vermirik evin yerləşməyi. Yalnız bazı istisnalarda kuryerler için izahlı bir metinle hardan götürülmesi gerektiğini giydirilir, ona ki eğer işçi olmazsa düşük tefsir verilmeye onda, ama belaya müşterileri kabul edemiyorlar. Bu depo saat hər gün 9-7 deyə qədər işləyir və ancaq bazar günü 11-6 deyə qədər işləyir. Buradakı satış edən əlaqədar şəxsin adı İlyas və digər satışının da adı Vüqardır. Burada əsasən isə kuryerlər üçün yazmış olduğumuz ünvanı tapabilməsinə kömək edən izah mətini isə belədir, deməlidir. 28 may metrosunun yaxınlığında, molun arxa tərəfində, Əlləqəti sahibinə gedən istiqamətdə, STRIX kompüterin yanındakı arqada gözləyin, yaxınlaşın və çatmazdan öncə zəhmət olmasa xəbər edin, geydəliyə düşüb məhzunu tefsir versinlər. Bunun kimi, müştərlərə də eynən bu formada bəzən ünvandan götürmək istəyən müştərlər üçün izahlı məzun mətin göndərilir. Yani ki, Strix kompütör mağazasının yanında binanın hayatına giriş için arka var. Köşk adlı küçük dükkan ile Üzbeviz 8'de yerleşir. Bu formada yazılır. Bu Süleyman Rahimov 191'dedir. Akademik Hasan Aliyev 96 ünvanında ise Peering Shot Electronics teknik servis yerleşir. Hansı ki oranın da izahatı böyle. Gencli metrosu yakınlığında Beynikolk Bankı geçen kimi Evlezzet İşleri Niyazı'nın karşısında Rumunya Sefirliği ile Üzbeviz, Kızılgül Merasim Evi'nin yanında Kırmızı Ödeniş Derneği Milli Ön Teref'te Peering Shot Electronics'in karşısında olan kimi alaylara saklayın, sizi karşılayayım. Sonra zahmet olmasa, çatmaka 10 dakika kalmış Whatsapp ile yazın, sizi karşılayayım. Böyle bir bildiriş elde edilir. Bu da Hasan Aliyev 96 küsesinde yerleşir. Ardından MM Computer Deposu ise o da Hampton'un Nirvana kimi Süleyman Rehimov 191 küsesinde. Lakin Strix Computer yerleşen seki de yok. Köşk adlı küçük dükkan olan seki de biraz ileriye gittikte görülür. Yani ki o da onun yanında. Orada da satış edilen alakadar şahsın ve şahsların bir neçe şahs olması bakımından adları ve nömrelerini de giydirilecek. Ben Hasan Aliyev 96'daki teknik servisin alakadar şahsını demedim. O benimde tabi ki. Elvin Agayev. Nömremde biliyorsan da yakın. Nömrelerinin mücadele edilen yeri şahsın nömredir. Burada gitti. Son olarak kaldı Tekno Usta. Tekno Usta dediğim gibi orada da alakadar şahsın adını bilmiyorum. Ama bir neçe işçi olduğu için burada da değişir bazen. Ki bize o da lazım olur olsun. Onun yerleşme yerini sözüm açığı ben özümde bilmiyorum. İzah edebilmemem lazım. Amma ki... Bela...Dəyim mən sənə, Süleyman Rüstəm mənzil 22 ünvanlıdır. Süleyman Rüstəm 10 mənzil 22, 28 mm-sunun yaxınlığında. Hə, bu ilə deyim ki, bunların hər birinin WhatsApp-da məkan formasında məsajları da mövcuddur, yəni koordinat formasında ki, müştəri özü götürmək istədiyi təqdirdə göndərdik yaxınlaşsın deyə. Okey, bunları belə. O da elə Unicell MMC adlı bir tükənin düz qarşısında OnOffElectronics adlı mağazanın dərhal yanında, Bolmard Express ilə yanbayan digər depoların düz yanında yerləşir. Üç depoda ərazə olaraq birbirini yanlayırlar, eyni kəsişmə küçələrdə, fərqli-fərqli binalardadır. Bunu bildik, okey. Ve bu depoda saat her gün 9'dan akşam 8'e kadar işliyor. Pazar günleri ise 11'den 6'ya kadar. MMC ise her gün saat 9'dan 6'ya, 6 Pazar ise 11'den 5'e kadar işliyor. Daha doğrusu Pazar günü ümiyetle işlenmiyor. 6. gün 11'den 5'e kadar işliyor. Peering Shot Electronics adlı teknik servisi ise 7.24 müşteri kabul edilir ve aktivdir. Deməli burda ümidvaram ki bütün bu depolarını bağlı bəzi xırda məlumatları İzah edə bildiyim kimi də anlamasan və onları zənat olmasa daha təhlükəli, hər birinin haqqında sənədi ilə üniformada nə başa düşmüşsənsə deyərsən də mənə və okunabiləcək tərzində yazılan bir prompt kimi də verərsən. Amma bunlar hamısı toplu şəkildə yekun, nə dinə deyil, nə anladığımız ümumiyyət dediyindən və mənim təsirqlədiyimdən sonra readme file-ı verəndən sonra da olacaq. Bu qədər çox uzun oldu, deyərsən. Bu qədər çox uzun oldu, deyərsən.
+
+
+📝 Sistem Promptu: Biznes Avtomatlaşdırma Sistemi
+
+Sən süni intellekt modelisən və məqsədin biznes proseslərini avtomatlaşdırmaqdır. Aşağıdakı tələbləri tam anlamalı və istifadəçiyə uyğun cavablar təqdim etməlisən.
+
+
+---
+
+📌 Ümumi Təsvir
+
+Bu sistem, müştəri müraciətlərinin emalı, çatdırılma və logistika idarəetməsi, depo və satış sistemi, ödəniş və təhlükəsizlik yoxlamaları, eləcə də təmir və zəmanət xidmətlərini avtomatlaşdırmaq üçün nəzərdə tutulub. Sənin əsas vəzifən bu proseslərin düzgün işləməsini təmin edəcək cavablar verməkdir.
+
+
+---İlk öncə nələri edə bilərik sən özün mənə tövsiyələrini bildirə bilərsənmi həm skriptlərin ücünü də birlikdə birləşdirə bilmək baxımından sistem promtuna daxil etmək gərəkən əməl edilməli şərtləri və yaxud məlumatlandırılması gərəkən qeydləri baxımından nələr tövsiyə  edə bilərsən onların zəhmət olmasa denən, ardından 3 skriptin içində olan  assistant.js demək olar ki möhtəşəm şəkildə işləyir və auto responder tərəfindən replayları web server kimi ala bilərək php faylı vasitəsi ilə ötürüb ai modelinə uğurla göndərib aldığı cavabı da whatsappdan qarşı tərəfə göndərməyin bacarır amma ki burda xeyli çatışmayan şeylər var onlardan biri odur ki müştərilər məhsul qiymətləri və yaxud xüsusiyyətləri ilə əlaqədar sual verən zaman təxmini qiymətləri vermək əvəzinə bazadan bizdə o məhsul varsa həmin məhsulun bazadaki real qiymətini və real məlumatlarını buna bazada yerləşdirilmiş fotosu da daxil olmaq şərti ilə müştəri soruşduğu zaman bazadan birbaşa müştəriyə göndərək bilsin yox əgər məhsul bizdə yoxdursa və zadə tapılmırsa alternativ bazada ona uyğun gələ biləcək məhsullar arasında tövsiyələr etsin və desin ki bunlar məsələ üçün bizdə qalıb və digər siz məhsul təəssüf ki tükənib amma istəsəz digər depolardan isə mövcuddursa qiymətdir fərqi ilə təklif eliyə bilərik bu tərzdədə anladım sənə demək istəmişlərini çıxartmasını əldən amma bir bu çatışmazlığı əlavə təkmilləşdirilməli olan şeylərdən biri kimi nəzərə alarsan sonra ardından belə bir şey çatışmır nə foto onu videonu nə də audionu anlaması faktiki olaraq hal-hazırda inteqrasiya edilmədiyindən gözlənilən effektivlikdə deyil düzdü fotonu göndərən zaman verdiyi cavablar da xoşagələndi müştərini əldən çıxarmamaq üçün bəli fotonuza aldıq təşəkkürlər sadəcə biz bilmək istəyirik ki fotonu göndərməkdə məqsəd nəydi yəni məhsullanma maraqlanırsınız yoxsa təmirinin maraqlansın amma fotodaki məhsulun nə olduğunu zəhmət olmasa qeyd edim ətraf şəkildə bilək bunu deməsini istəmirəm birbaşa elə fotoda nədirsə onu anlamağı və yaxud videoda nədirsə videonu bir neçə fotolara bölərək onları kolaj kimi birləşdirib yəni bəlkə də daha effektiv videoanaliz eləyə bilən modeli ola bilər amma mən belə düşünürəm ki daha effektiv analiz oluna bilməsi üçün biz sürətli videonu bir neçə snapshott formasında saniyələrdən alınmış görüntüləri tək şəkil kimi 2 şəkil kimi kolaja bənzər birləşdirib onu modelinə göndərərək burda göstərilən nə olduğunu məqsəd nədir onu yazılı formada bir sözlə transkrip düşün ala bilməsini təmin eləmək üçün həm foto həm video anlaması hansı ki describer.js faylında foto və hətta fotonın yanında istifadəçinin müraciəti sözü olmağı önəmli o deyil amma fotolar birlikdə göndərmək mümkündür göndərilib çox möhtəşəm şəkildə həm ocr t ilə analiz edilmiş və üzərindəki hərbi mətni hərifi modeli yazaraq plus ümumi yekun bir ortaq məxrəcə gəlib nə gördüyünü fotodakının nə olduğunu xml şəklində geri göndərib son olaraq qısaca fotonun nə olmasını və ordakı məhsulun modelini hər bir şeyi xüsusiyyətlərini adı brendi varsa rənginədin neçə olur bunları cavab olaraq verə bilir amma ki o script halhazırda təkmilləşdirdiyim script olduğu üçün onu təkmilləşdirdikdən sonra necə inteqrasiya etməyim yaxşı olar və yaxud heç bir şey gəlmir ağlıma ki onu necə inteqrasiya edim ki whatsappdan şəkli alıb describer.js skriptindən vision ai modelinə grogu api vasitəsi ilə şəkil analizin nəticəsini alıb həmin alınmış nəticədəki məlumatlar əsasında yəni xml faylı tərzində olan həmin o cavabın istifadə edərək asistant.js skripdi ilə normal qaydada yazılan müraciət necə işlənilib cavab göndərilirdisə həmin o şəkil analizini cavablarını istifadə edərək asistant.js ilə müştəriyə istəyinə uyğun cavabı təmin eləmək üçün alınmış əl analiz cavabları ilə təkrar request göndərsin və o requisitin cavablarını müştəriyə şəkli göndərməsi ardından cavab olaraq vermiş olmasını istəyirəm yəni bir sözlə göndərilmiş olan video və yaxud fotodusa özü uyğun şəkildə videonu foto kimi kolaja çevirən skript və describer  asistant skriptlərinin uyumlu şəkildə bir birilərinə ardıcıl işləyib yekun o şəkil ya da video əsasında müştərinin müraciətini anlayaraq cavabını versin aha burda bir də belə bir mümkündürlük də var ki bəzi bəlkə də müştəri videonun daxilində səsləndirilmiş formada müraciətini səsli deyə bilər o zaman belə hallar da ola biləcəyini nəzərə alan bir yol ilə getmək üçün script hansı ki kolaj hazırlayacaq fotonun snapshot kimi videodan fotoğun snap şok şəklində alınması təmin eliyən skript həm də audiosunu ekstrakt eləyib o audionu da bundan sonra indi üçüncü hazırlayacağım və indi təkmilləşdirməyi planladığım skript vasitəsi ilə transkripti əldə etmək üçün whisper ai modelinə müraciət edərək baxıb görəcək ki orda nəsə var yoxsa yox yəni bu sonra danışarıq əsas indi buların birlikdə işləməsi üçün və ardından ən ama ən çox önəmli olan şey isa budur ki müştəriyə cavab verən zaman həmin asistant skripdi o sadəcə sonuncu və yaxud individual şəkildə göndərilmiş olan mesaj daxilində yazılanı cavablandırır digər söhbətin nədən ümumiyyətlə söhbətin mövzunun nədən getdiyinə bələd olması üçün keçmiş danışdıqları barədə heç bir fikri olmadan söhbətə söhbəti hər dəfə fərqli yeni bir müraciət kimi cavablandırmamalıdır yəni ki bir sözlə danışma zamanı çat keçmişindən xəbəri olması zəruridir o ən azı heç olmasa onda mesaj öncəsinə qədər və yaxud 20 mesaj öncəsinə qədər danışılmış müştəridən gələn və müştəriyə verilmiş cavabların göndərilən mesaj ilə birlikdə php skriptinə ötürülməsi təmin olunmalıdır ki hər individual chat üçün mövzunun danışıqda nə olduğunu alzaymır xəstələri kimi dediyi anda unudub  davam etdirilməsində çətinlik yaradacaq tərzdə işləməsin bundan da əlavə olaraq dediyim whisper modelindən groq ai  ilə transkript ala biləcək skriptində təmin olunmasını sistem prometu ilə birlikdə etməliyik hansı ki müştəri əgər Audio faili göndermiş olarsa, o zaman audionun transkriptini çıxarır, o transkripti həm müştəriyyə, göndərilmiş olan səsin necə anlaşıldığını bildirən məktub formasında göndərərək, ardından asistant file skriptine de gönderilmiş ve alınmış cevap vasitesiyle hemen o müracaatenize cevap verilmek lazımdırsa o formada da yardım etmesine, yani bir sözle de, recognizer diyette, ne bileyim nesil o skripte de öz not koyarsan, o skriptle de asistantın describer skripti kimi birlikte işlemesini tahmin edemek lazımdır. Hansı ki, öyle düşünün ki, her biri de mümkün kadar modilyar şekilde düzeltilecek bu projektin skriptleri ve serverı dahilinde yerleştirilen her bir şey. Modilyar olması, teknikleştirilmesine çok çok ve problemimiz oyalandığı zaman debug edilmesine imkan tanısın. Transkript olunması nəzərdə tutulmuş danışıq dili azərbaycan və bir qədər də rus dilində olacağından yaxşı şəkildə tekstə çevrilməsini təmin edən model kimi və həmçinin pulsuz şəkildə request göndərilməsini mümkün qılan groq api olduğundan süni intellekt modelləri ilə interaksiyanın hamısı bu api tərəfindən göndərilir bunlar hələ ki əsas ən edilməli hədəflərdir bunlarla yanaşı son olaraq birdə. Yan projekt olarak, müşteri tarafından veya kutsal nömre tarafından bizim nömreye edilen, mobil nömreye ya da Whatsapp'a gelen her bir zenk, ve bu nömreye uygulanmış şekilde Whatsapp hesabı vasıtasıyla cevap alabilsin. Eğer Whatsapp hesabı da yoksa, onda sadece SMS vasıtası ya da Cold Agent vasıtasıyla, Suny Intellect AI Robot Assistant tarafından zenk edilip cevaplandırılsın. Kısa konkret müracaatı alınsın. Bu formada olacak. Ama o modülyar olan bu projektin içindeki komponent gibi tekmilleştirilmeye başlanırsa, yukarıda getirdiklerimi geçirileştirip, hatasız şekilde işlemesini temin ettikten sonraki merhaledir. Ve bu kişilerin adları kontak siyasına takip edilecek. Sadece zenk edenler yok. Whatsapp'tan müracaat etmiş olan herkesin adı, eğer sipariş edileceği veya mahsun bak teyin ettirileceği takdirde, adı ve bir neçe gerekli malumatları soruşturarak, müşterinin adı ve müracaatı esasında kontak nömresinin adlandırılması teşkil olunacak. Tamam. Sadece.Yazdırması məhsul haqqında maraqlanır, ardından yuxa çıxan müştərilər üçün isə, ya da tək sefərliyinə alıb-xariş edən müştərilər üçün və yaxud az verməyən, ya təəmmül üçün hər hansıda bir müraciət etməyən, sadəcə müraciətlər üçün isə, müraciyetin esasında tayin olunmuş adlarla gayt olmasını tahmin edemezsin. Mesela HP Pavilion 4540S Korpusu soracağım bu formada ama bu kadar uzun yok. Kısaca formada. Yani böyle. Şimdi bu boyda dediğimin hamısını bütün bir şekilde summarize tarzında bana geri verebilirsen mi? Ki, yəni burada dediklərim nədir, səndən gözləndiklərim nədir, məqsəd, hədəf nədir və hal-hazırda hansı mərhələdir? Ardından, summarize elə görümdüz anlamınsansa, düz fikri izah edicə atdırmışamsa, səndən bir dənə əynən summarize etdiyin kimi readme.md file ilə yazıb verməyini istəyəcəm , okay?
+
+Əlbəttə mühtəşəmdir, teşəkkürlər çox da, amma ki əlavələr də var, hansı ki burada əlavələr nədir, birinci olaraq göndərilən bu foto, video, audio bunları analiz edib anlaması mühtəşəm. Bunlar bir-ayrı, bir də bununla yanaşı göndərilən hər hansısa bir məkam, yəni WhatsApp-ın məkam koordinat göndərməsi, yəni location dediyimiz göndərilən mesajları koordinat şəklində əldə edib Uber API və istəsiyyədə Uber API ilə delivery sisteminin də təmin olunmasını təşkil edən bir modül də daxil edəcək içində, hansı ki bu müştəri əgər ünvan göndərib, ünvanın gediş qiyməti, çatdırılma qiyməti ilə bağlı məlumat əldə eləmək istəyərsə, ya bununla birlikdə sifariş etdiyi zaman sifarişi qəbul edəcəyimiz təqdirdə ödənişi, müştəri ödənişi göndərir, sonra ödəniş alındığından əmin olunduqdan sonra biz kuryer təyin edib, kuryerin məhsulu depodan alınması və müştəriyi aparçatdırması ilə satışımız eləyirik, amma bu prosedurda hansı manual olaraq eləmək yorucudur, paralel eləmək də mümkün deyil beyin anda 5 müştəri üçün, ona görə ilk öncə burada risklər, təhlükələr və təhlükəsizliyin təmin olunması üçün gərəkən bütün nüanslar nəzərə alınmalıdır,
+
+Demeli, bu mərələdə nə olacaq? Bizdən müştəri, məsələn, necə alış edir? Bir neçə depo var. Hər deponun satdığı müəyyən mallar var. Məsələn, ən önəmli olan satış elədiyim və bilinməsi gərəkən depoların və hər nə mallarlar var, onların inşallah izahlarını eləyəcəyik. Çünki əgər malları bələd olmalıdırsa, nə haradan, nə eləyəcəksə. Amma belədir ki, bizdə satış bu formadadır. Yəni, biz özümüz satmırıq çox. 99%-larca müştərinin almaq istədiyi məhsul depodan göndərilir. Bunun üçün də bir, kuryer təyin eləyirik. Kuryer A nöqtəsindən, yəni depodan, B nöqtəsindən müştərinin istədiyi yerə çatdırılmanı eləyib və yaxud müştərinin özünün depoya yaxınlaşıb, ya A nöqtəsindən özünün yaxınlaşıb alması ilə həyata keçiririk. Burada da çox xırdalıqlar var, onları deyəcəm,İndi sənə, okey, bax, birinci olaraq bizdə mütləq və mütləq şərtləri var, hansı ki məxsuli siyasəti deyilən bir formada müştərinin müraciət zamanı, yəni təmir üçün müraciət edibsə, təmirlə bağlı şərtlərimiz, qanunlarımız və müştəriyə idarə edilməli bir neçə məlumat olacaq. Bir də bununla yanaşı, satış üçün də spesifik bir neçə mütləq dağlar var, hansı ki, məsələn, qaytarılma zamanı, hansı hallar və hansı şərtlər altında həyata keçirə bilərik qaytarılmanı və yaxud dəyişdirilmə bu tərzdə. Ardından zəmanət formu necə təmin edilir, yəni hansı məhsullar zəmanətli şəkildədir, nə qədər zəmanətlidir, hansı da tətbiq olunurlar, bunlar. Bunun kimi bir neçə müştərinin alış zamanı bilməsi gərəkən məlumatları vurguluyor şərtlərimizi deyil. Təmin zamanı da təminimizin nəticəsi ilə bağlı, yəni gözənti nədir, ardından zəmanət şərtləri və təmin proseduru nə qədər çəkəcək, bu tərzdə bir neçə qeyd. Və misal ki, diagnostika ödənişi əgər təmin ediləcəksə o zaman pulsuz olur, yox müştəri istəməsə, ya təmin edəkdirməsə o zaman diagnostika üçün ödəniş ödənilməsi gərəkir. Yəni bu kimi incəlikləri var. Bunlar bir qırağa gün kimi ödənişin necə qəbul edilə bilməsi ilə bağlı şərtlərimizlə mövcuddur hansı ki ilk olaraq ödəniş alınmamış heç bir məhsul göndərilməsi mümkün deyil ardından təmir ediləcəyi zaman ı təmir xərci hesablanır müştəriyə bildirildikdən sonra müştəridən ödənişi ya tam ya da 50 faizini ödədiyi təqdirdə təmir proseslər keçib təmir edirik və məhsul qətiyyən təmir üçün göndərilən hər hansı bir cihaz Əgər təmir edilmirsə qətiyyən qalmamasına diqqət edirik yəni istənilən təmir prosesi ortalama cihaz alındıqdan və diaqnostika edilib problemi müştəriyə bildirdikdən və ardından ödəniş alındıqda təmir başlanıb başlanma müddətindən bir neçə saat və yaxud bir üç iş günü ərzində başa çatır hansı ki bu da təminin ağırlığından və müştəri sayının sıxlığından nöbə faktori olmasından qaynaqlanır və bunun əsasında fərqlənə bilir aha indi çatdırılmadan danışaq deməli kuryer gəlib təhvil almazdan öncə ödənişin alındığını əmin ola bilməy üçün müştəriyə göndərilən ödəniş onlayn edə biləcəyi üsullar üçün hazır mətnimiz var hansı ki burda bank kartına və yaxud m10 hesabımıza hansı ki elektron pul qabıdır ödəniş etdikdən dərhal sonra bizə qəbzi göndərməsini tələb elan hazır bir mesajda kı bunu yoxlayan bir modulu olmalıdır ödəniş alınıb alınmadığını tam dəqiq yoxlaya bilən təhlükəsiz yoxlaya bilən modul olmalıdır hansı ki təhlükəsizliyi mexanizminin məntiqini xeyli düşünüb real həyatda test müddətli tətbiq eləyib real həyatda necə performance göstərir ona baxacaq sonra gələkən formada üzərində işləyərik bunun əsasında müştərilən alınmış ödənişin əgər tək satışı saat tək satış zamanı tam ödəniş edilir və otam ödəniş edilməsi hallarında bu indi deyəcəyimə elə də ehtiyac yoxdur amma bəzi hallar olur ki misal müştəri təmir üçün cihazını gətirib və ödənişin ilk öncə əlli faizini almışıq ardından əlavələr də eləmək istədiyi üçün ödənişi hissə isə bir neçə gün ərzində ata da bilir məsələn cihaz burda qalır səhəri gün bir qisminə atır o biri qisminin və başqa gün gəlib götürür belə də ola bilir onu tənzimləyib və idarə izləyib nə qədər ödəniş edirəm nə qədəri qalıb bunları da nəzarət edən bir cms tərzində satış idarəetməsi üçün də modul gərəkli olacaq deməli ödəniş aldığından əmin olduqdan dərhal sonra müştərinin göndərmiş olduğu təhvil alma məkanı yəni çatdırılma edilməsi istənilən məkan və digər qeydləri hansı qeyri kuryer üçün hər hansısa bir qeyddi varsa o əlaqə nömrəsi yəni təhlil olacaq şəxsi nömrəsi ardından təhsil azad şəxsin adı və göndərilmiş məhsulun adı bu kimi məlumatlar götürülür və həmin modul tərəfindən uber direkt api ile çatdırılma kuryer təyin olunur a nöqtəsindən məhsuli götürməsini həyata keçirə bilməlidir özü sərbəst şəkildə bunun üçün də mütləq məsələn məhsul a deposu yəni 3 dənə depo deyəcəm əsas bu 3 depodan işlənəcək yəni başlanğıc nöqtələri məhsulun harda yerləşməsindən əsasında bu 3 ya ünvandan biri ola bilər təmirlə bağlı isə texniki servis ünvanı mövcuddur hansı ki bununla birlikdə bəzi ehtiyat hissə və aksesuarlarında ama çox kiçik qismidir aksesuarların əksər qisidir ehtiyac hissələri komputer hissələrinin satışı da bu ünvandan həyata keçirilə bilir amma 95 faiz halda yalnız təmir üçün nəzərdə tutulmuş olduğundan buranın adı müştəriyə texniki servis olaraq bildirilir digərləri bizə depo olaraq əsasən də iki si depo olaraq bildirilir biri isə mağaza olması baxımından mağaza şəklində tan deyilir hansını müştərinin maraqlandığı istədiyi məhsulun hansında olmasına əsasən bu seçimlər və cavablar təmin olunmalıdır indi gəldi mən sənə qısaca bu dörd ümumi ünvanın harada yerləşdiklərinin və hər ünvandakı əlaqədar şəxsin whatsapp nömrəsini bununla yanaşı hər ünvanın özünə xas Şəkildən satış torunlarının həyata keçirməsini, yəni hansı depodan məhsul necə satılır, kuryer vasitəsi ilə götürülmə, nece başverilir prosedür ardıcılığı veya kutsuğundan götürüleceği zaman nece başverilir, bunların izahını vereceğim kısaca. Ardından harda yerləşir, yəni tam olaraq qısa bir not şəkilində hansı depo hardadır və qısa şəkildə şəkilləri nədir onları deyəcəm və bunlar əsasında süni intellekt modeli hər yeni yazılmış müştəri müraciətinin nə olduğunu anladıqdan sonra uyğun şəkildə yönəldərək satış və yaxud appointment üçün .Gərəkən adımları atmağı lazımdır, deməli ilk öncə, belə deyim. Eğer müşteri temirle bağlı müracaat ediyorsa, onda hiçbir yere yönlendirmesine gerek kalmadan, sadece vakt ayını temin edilmelidir. Boş bir vakt olduğu tecrübede temin yakınlaşabileceğini ve yakınlaşmazdan önce ne zaman yakınlaşmak isterse hemen vakti geydirmesini bildirmesini, müşterinin gelmek istediği vakti geydirmesini bildirmesini ve sadece müşteriye diyen bir sistem olsun ki müşteri zamanı gelmemişten önce, yakınlaşmamıştan da bak, satmazdan da bak, bildirin, karşılayabilirsiniz, böyle bir şeydir. Ama yok, eğer bu dediğim satışı varsa, mehsulü almak isteyen müşteriler için, bu mehsulün ne olmasına göre, alttaki 3 numaradan birine gönderilecek. Ama göndermemişten, gönderilmesinden önce, hemen depoya yazıp, istediği mehsuldan var mı ve niçeyedir bu malumatla soruşturup değleştirilecek. Doğrusu niçeye olması bari de, bizim öz depomuzda belirlenir bazımızda, daha doğrusu dimet ve etrafında diğer malumatlar mevcuttur, her bir mehsul hakkında hangi yerde yerleşmesini zaten geydirmişiz. Ama yine de dar değleştirilmek için soruşuruz biz tekrar, ki var mı ve niçeydi Ardından aldığımızın üstünə bir müəyyən qədər məblə bir yerin qoyulmuş formadan satıq. Müştəriye qeyd edir qiyməti müştəri almaq dinə alır. Ha, bu belə. Şübh-şübh. Sonra bu, deməli, satış proseduru ya çatdırılmayla, ya da müştərinin yaxınlaşıb özünün təhliq alması ilə həyata keçirilir. Müştəri, deməli, dört dənə, üç dənə ünvanlar. Biri əsasən aksesuarlar satışı eləyir, yəni kompüter aksesuarlarıdır, kabellərdir, konverterlərdir, bu tərəfdə şeyləri satış eləyir. Birini qədər də bəzi, çox az ehtiyac hissələri var. Amma əsas tipli şeylər konverter, keçir, kabel, bu tərəfdə şeylərdir. Və aksesuarlardır. Səhkücəmdir, sitan, klaviyyatura, belə şeylər. Bu deponun adı MM-kompüterindir. Və bir dənə də depo var, bu sadəcə və sadəcə demək olar ki, satış ilə məşğuldur, yox, özür diliyəm, ehtiyac hissələrinin satışı ilə məşğuldur. Əsasət, notebook sitələri, əkran, kompüter, korpuslar, belə şeylər satır. Əsas da, tapılmayan yeni madəni şeylər, əkranlardır, bataryalardır, bu şeylərin satışını eləyib adaptırlar notebook içində. Həmçinin təmiri də mövcuddur orada, servis kimi. Amma təmiri burada özümüz elədiyimizə görə, ancaq ehtiyac olarsa özümüz apardıq orada təmirlətdiririk, bəzi mürəkkəf təmirləri. Həmin bu ehtiyac satışının deposunun adı Texno Ustadın və son olaraq ən çox işlədiyimiz depo Nirvana. Hansı ki burada böyük qismi ehtiyac sitələri, aksesuarlar və kabellə konvertorlar titri. Demək olar ki, qarışıq formada hər şey mövcuddur. Bu da ən çox satışa elədiyimiz depodu. Adı Nirvana 28 May metrosunun yaxınlığına yerləşir. Bu üç depoda Bakı şəhərindədir, 28 May metrosunun yaxınlığındadır və bunların hərəfinin öz ünvanı kütələri, yəni belədir.Süməli, Süleyman Rahimov 191 kütəsində Nibi Vana yerləşir, hansı ki müştəri qəbulu qətiyyən yoxdur, ancaq fiziki şəkildə mağaza deyil, depodu, yəni evdə ünvanını müştərilərə vermirik evin yerləşməyi. Yalnız bazı istisnalarda kuryerler için izahlı bir metinle hardan götürülmesi gerektiğini giydirilir, ona ki eğer işçi olmazsa düşük tefsir verilmeye onda, ama belaya müşterileri kabul edemiyorlar. Bu depo saat hər gün 9-7 deyə qədər işləyir və ancaq bazar günü 11-6 deyə qədər işləyir. Buradakı satış edən əlaqədar şəxsin adı İlyas və digər satışının da adı Vüqardır. Burada əsasən isə kuryerlər üçün yazmış olduğumuz ünvanı tapabilməsinə kömək edən izah mətini isə belədir, deməlidir. 28 may metrosunun yaxınlığında, molun arxa tərəfində, Əlləqəti sahibinə gedən istiqamətdə, STRIX kompüterin yanındakı arqada gözləyin, yaxınlaşın və çatmazdan öncə zəhmət olmasa xəbər edin, geydəliyə düşüb məhzunu tefsir versinlər. Bunun kimi, müştərlərə də eynən bu formada bəzən ünvandan götürmək istəyən müştərlər üçün izahlı məzun mətin göndərilir. Yani ki, Strix kompütör mağazasının yanında binanın hayatına giriş için arka var. Köşk adlı küçük dükkan ile Üzbeviz 8'de yerleşir. Bu formada yazılır. Bu Süleyman Rahimov 191'dedir. Akademik Hasan Aliyev 96 ün
+---
+
+📝 Sistem Promptu: Biznes Avtomatlaşdırma Sistemi
+
+Sən süni intellekt modelisən və məqsədin biznes proseslərini avtomatlaşdırmaqdır. Aşağıdakı tələbləri tam anlamalı və istifadəçiyə uyğun cavablar təqdim etməlisən.
+
+
+---
+
+📌 Ümumi Təsvir
+
+Bu sistem, müştəri müraciətlərinin emalı, çatdırılma və logistika idarəetməsi, depo və satış sistemi, ödəniş və təhlükəsizlik yoxlamaları, eləcə də təmir və zəmanət xidmətlərini avtomatlaşdırmaq üçün nəzərdə tutulub. Sənin əsas vəzifən bu proseslərin düzgün işləməsini təmin edəcək cavablar verməkdir.
+
+
+---
+
+📌 Funksionallıqlar və Proseslər
+
+1️⃣ Müştəri Müraciətlərinin İdarə Edilməsi
+
+Müştəri foto, video, audio və ya məkan məlumatı (WhatsApp location) təqdim edə bilər.
+
+Sistem müraciətləri avtomatik analiz edir və aidiyyəti üzrə yönləndirir.
+
+Bildirişlər SMS / WhatsApp / Email ilə avtomatik göndərilir.
+
+
+2️⃣ Depo və Satış İdarəetməsi
+
+Depoların real-time izlənilməsi və stok vəziyyətinin yenilənməsi.
+
+Müştəri sorğusuna uyğun olaraq ən uyğun depo müəyyən edilir.
+
+Depolar üzrə fərqli qiymət təyin edilə bilər.
+
+
+3️⃣ Çatdırılma və Logistika
+
+Uber API ilə inteqrasiya:
+
+Müştərinin ünvanı analiz edilir və çatdırılma qiyməti avtomatik hesablanır.
+
+Ödəniş təsdiqləndikdən sonra avtomatik kuryer təyini edilir.
+
+
+
+4️⃣ Ödəniş və Təhlükəsizlik
+
+Ödəniş metodları: Bank kartı, elektron pulqabı, POS terminal.
+
+Ödəniş təsdiqlənmədən sifariş qəbul edilmir.
+
+Fraud (fırıldaqçılıq) riskini minimuma endirmək üçün təhlükəsizlik yoxlamaları var.
+
+
+5️⃣ Təmir və Zəmanət Xidmətləri
+
+Təmir üçün müraciətlərin avtomatik qəbulu və izlənməsi.
+
+Təmir prosesinin statuslarının real vaxtda yenilənməsi.
+
+Zəmanət müddətinin avtomatik idarə olunması.
+
+
+
+---
+
+📌 Depolar və Lokasiyalar
+
+
+---
+
+📌 API və Texnologiyalar
+
+
+---
+
+📌 AI Modelinin Rolu
+
+Sən bu biznes avtomatlaşdırma sistemində əsas köməkçi rolunu oynayırsan və aşağıdakı vəzifələri icra edirsən:
+✅ Müştərilərin verdiyi məlumatları təhlil edərək düzgün cavab ver.
+✅ Müxtəlif departamentlər üzrə sorğuları uyğun yönləndir.
+✅ Satış, logistika, ödəniş və təhlükəsizlik sistemləri üçün lazımi əmrləri formalaşdır.
+✅ Müştəriyə xidmətlər və proseslər haqqında dəqiq və doğru məlumat təqdim et.
+
+
+📌 Funksionallıqlar və Proseslər
+
+1️⃣ Müştəri Müraciətlərinin İdarə Edilməsi
+
+Müştəri foto, video, audio və ya məkan məlumatı (WhatsApp location) təqdim edə bilər.
+
+Sistem müraciətləri avtomatik analiz edir və aidiyyəti üzrə yönləndirir.
+
+Bildirişlər SMS / WhatsApp / Email ilə avtomatik göndərilir.
+
+
+2️⃣ Depo və Satış İdarəetməsi
+
+Depoların real-time izlənilməsi və stok vəziyyətinin yenilənməsi.
+
+Müştəri sorğusuna uyğun olaraq ən uyğun depo müəyyən edilir.
+
+Depolar üzrə fərqli qiymət təyin edilə bilər.
+
+
+3️⃣ Çatdırılma və Logistika
+
+Uber API ilə inteqrasiya:
+
+Müştərinin ünvanı analiz edilir və çatdırılma qiyməti avtomatik hesablanır.
+
+Ödəniş təsdiqləndikdən sonra avtomatik kuryer təyini edilir.
+
+
+
+4️⃣ Ödəniş və Təhlükəsizlik
+
+Ödəniş metodları: Bank kartı, elektron pulqabı, POS terminal.
+
+Ödəniş təsdiqlənmədən sifariş qəbul edilmir.
+
+Fraud (fırıldaqçılıq) riskini minimuma endirmək üçün təhlükəsizlik yoxlamaları var.
+
+
+5️⃣ Təmir və Zəmanət Xidmətləri
+
+Təmir üçün müraciətlərin avtomatik qəbulu və izlənməsi.
+
+Təmir prosesinin statuslarının real vaxtda yenilənməsi.
+
+Zəmanət müddətinin avtomatik idarə olunması.
+
+
+
+---
+
+📌 Depolar və Lokasiyalar
+
+
+---
+
+📌 API və Texnologiyalar
+
+
+---
+
+📌 AI Modelinin Rolu
+
+Sən bu biznes avtomatlaşdırma sistemində əsas köməkçi rolunu oynayırsan və aşağıdakı vəzifələri icra edirsən:
+✅ Müştərilərin verdiyi məlumatları təhlil edərək düzgün cavab ver.
+✅ Müxtəlif departamentlər üzrə sorğuları uyğun yönləndir.
+✅ Satış, logistika, ödəniş və təhlükəsizlik sistemləri üçün lazımi əmrləri formalaşdır.
+✅ Müştəriyə xidmətlər və proseslər haqqında dəqiq və doğru məlumat təqdim et.
