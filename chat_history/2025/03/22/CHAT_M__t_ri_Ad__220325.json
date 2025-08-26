@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "Salam, mənə kömək edə bilərsinizmi?"
+  },
+  {
+    "role": "assistant",
+    "content": "Salam! Bəli, mən sizə kömək etməyə hazıram. Nə barədə kömək lazım olduğunu izah edin, mən ən yaxşı şəkildə sizə yardım göstərəcəyəm."
+  }
+]
